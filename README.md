@@ -1,3 +1,5 @@
+<img src="resona_logo.png" alt="Resona Logo" width="100">
+
 # Resona
 
 **Electroacoustic characterization and DSP optimization of conferencing audio systems.**
