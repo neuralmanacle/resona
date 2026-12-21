@@ -2,38 +2,59 @@
 
 # Resona
 
-**Electroacoustic characterization and DSP optimization of conferencing audio systems.**
+**PeopleLink acoustic engineering role preparation — independent product-focused R&D case study**
 
-An independent, reproducible engineering case study by Arjun K Shenoy (Neural Manacle). Resona investigates how physical sound propagation, transducers, room acoustics and signal processing influence speech communication. It complements [Drizel](https://github.com/neuralmanacle/drizel) and [Buss](https://github.com/neuralmanacle/buss) with hands-on acoustic measurement.
+By Arjun K Shenoy (Neural Manacle). Resona is an applied learning, measurement, tuning and validation laboratory built around the publicly documented audio technology of PeopleLink Unified Communications. Its purpose is to prepare for an Acoustic Engineer role, especially frequency analysis, electroacoustic specifications, speech processing and end-to-end conferencing performance.
 
-## Status
+> Independent portfolio project, not commissioned by or affiliated with PeopleLink. Device access, internal designs, hiring requirements and proprietary algorithms are not assumed. No actual PeopleLink device has been tested yet. All performance figures are manufacturer-published claims, not Resona results.
 
-Research planning and setup. **No physical measurements have been collected yet.** Hypotheses and theoretical predictions are not experimental results.
+## Start here
 
-## Research questions
+1. [Role preparation and learning roadmap](docs/roadmap.md) — priorities, milestones and interview readiness.
+2. [Product and technology atlas](docs/peoplelink/product-atlas.md) — model-specific specifications, source links and uncertainties.
+3. [System architecture](docs/peoplelink/architecture.md) — speech-to-network-to-speaker signal paths and R&D responsibilities.
+4. [Specifications-to-tests matrix](docs/peoplelink/validation-matrix.md) — what to measure, how and with which equipment.
+5. [Equipment](docs/equipment.md) and [methodology](docs/methodology.md) — measurement setups and reproducibility.
+6. [Interview preparation](docs/peoplelink/interview.md) and [troubleshooting guide](docs/peoplelink/troubleshooting.md).
 
-- How does the loudspeaker–room–microphone chain respond across frequency?
-- How does recorded level vary with distance compared with free-field predictions?
-- How do reflections, background noise and distortion affect captured speech?
-- Can measured-response-guided equalization improve the response at a defined listening position?
-- How can filtering and echo mitigation be evaluated objectively?
+## Product-focused research tracks
 
-## Experiment roadmap
-
-| Experiment | Deliverable |
+| Product family | R&D focus |
 | --- | --- |
-| [01 Signal generation](experiments/01_signal_generation/) | Known test signals and FFT checks |
-| [02 Frequency response](experiments/02_frequency_response/) | Repeatable relative response plots |
-| [03 Distance attenuation](experiments/03_distance_attenuation/) | Measured vs theoretical relative level |
-| [04 Room acoustics](experiments/04_room_acoustics/) | Impulse response and decay estimate |
-| [05 Noise analysis](experiments/05_noise_analysis/) | Noise spectrum and comparative levels |
-| [06 Harmonic distortion](experiments/06_harmonic_distortion/) | Harmonics vs playback level |
-| [07 Equalization](experiments/07_equalization/) | Before/after response at fixed geometry |
-| [08 Speech enhancement](experiments/08_speech_enhancement/) | Controlled noise and echo evaluation |
+| Quadro / UVC 35B | Desktop speech pickup, 360° coverage, send/receive frequency response, AEC, AGC, ANS, full duplex, USB/Bluetooth |
+| AIO Alpha / 4K AF soundbar | Mic arrays, speaker response and SPL, beam coverage, speech quality, camera/audio tracking and USB integration |
+| DSP-CM / DSP-CM Pro | Ceiling microphones, distant speech, phantom supply, remote/local reinforcement, echo and smart mixing |
+| Pro Audio DSP 12 Channel / Multichannel All-in-One | Balanced analog I/O, gain staging, THD+N, dynamic range, matrix routing, EQ, compression, feedback control |
+| AOE ceiling array / R32 | MEMS arrays, beamforming, DOA, zone isolation, noise/reverb/echo processing, Dante/PoE, latency and camera presets |
+| AOE system accessories | Dante-to-USB bridge, DSP and ceiling speakers: routing, synchronization, integration and room-level acceptance |
 
-## Getting started
+## Practical experiments (all pending)
 
-Requires Python 3.10+ and optionally Room EQ Wizard (REW), a loudspeaker, microphone and recording software.
+| ID | Protocol | First practical output |
+| --- | --- | --- |
+| E01 | [Signal generation](experiments/01_signal_generation/) | FFT, sweep, level and digital-reference validation |
+| E02 | [Frequency response](experiments/02_frequency_response/) | Measurement chain response with uncertainty |
+| E03 | [Distance attenuation](experiments/03_distance_attenuation/) | Pickup range and level vs distance |
+| E04 | [Room acoustics](experiments/04_room_acoustics/) | Impulse response, decay, C50 |
+| E05 | [Noise analysis](experiments/05_noise_analysis/) | PSD, band noise, SNR |
+| E06 | [Harmonic distortion](experiments/06_harmonic_distortion/) | THD, THD+N distinction, headroom |
+| E07 | [Equalization](experiments/07_equalization/) | Measured before/after tuning |
+| E08 | [Speech enhancement](experiments/08_speech_enhancement/) | Controlled speech/noise baseline |
+| E09 | [Microphone and coverage](experiments/09_microphone_coverage/) | Polar plot and room pickup map |
+| E10 | [Loudspeaker and enclosure](experiments/10_loudspeaker/) | SPL vs distance, directivity, distortion |
+| E11 | [Acoustic echo cancellation](experiments/11_aec_full_duplex/) | ERLE, convergence, double-talk |
+| E12 | [AGC, ANS and AI speech processing](experiments/12_agc_ans/) | Level steps, SNR improvement, artifacts |
+| E13 | [Array beamforming and DOA](experiments/13_beamforming/) | Simulated beam patterns and angular error |
+| E14 | [Pro DSP and audio routing](experiments/14_pro_dsp/) | Matrix mixer, gain, dynamics and mix-minus |
+| E15 | [Room reinforcement and feedback](experiments/15_feedback/) | Feedback-path simulation, EQ and gain margin |
+| E16 | [USB, Bluetooth and conferencing](experiments/16_connectivity/) | Latency, profile/format and full-system checks |
+| E17 | [Dante, PoE and network audio](experiments/17_dante/) | Network model and lab commissioning plan |
+| E18 | [End-to-end speech quality](experiments/18_system_quality/) | Conference room acceptance test |
+| E19 | [R&D verification and reliability](experiments/19_validation/) | Test fixture, regression and failure report |
+
+Each protocol distinguishes **home/simulation**, **PeopleLink DUT (device under test)** and **calibrated laboratory** work. Do not confuse a simulated signal with a device measurement. Do not use or reverse-engineer confidential firmware.
+
+## Getting started on macOS
 
 ```sh
 git clone https://github.com/neuralmanacle/resona.git
@@ -43,20 +64,10 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-Start with the [equipment checklist](docs/equipment.md), [research methodology](docs/methodology.md) and [roadmap](docs/roadmap.md). Follow the first experiment protocol and record real observations before drawing conclusions.
+Use REW, Python/SciPy, Ableton Live and available speakers/microphones. Upgrade to calibrated equipment only when necessary. See [test record template](templates/test-record.md), [bug report template](templates/bug-report.md), and [final report](reports/case_study.md).
 
-## Repository organization
+## Evidence and publication
 
-- `docs/`: equipment, methodology, theory and roadmap
-- `experiments/`: step-by-step experiment protocols
-- `src/`, `notebooks/`, `tests/`: future reproducible analysis and verification
-- `data/`: raw and processed data conventions
-- `reports/`: eventual engineering report and figures
+Record device model, firmware, routing, processing state, distance/angle, room, calibration, test-signal provenance, sample rate, analysis bandwidth, repeated trials and uncertainty. Store only authorized data; keep private speech local. Published specs are not automatically pass/fail limits if measurement conditions or tolerances are unspecified. Consult the exact hardware revision and qualified lab procedure.
 
-## Measurement limitations
-
-Initial consumer equipment is not assumed to be calibrated. Results represent the complete measurement chain, not an isolated loudspeaker or microphone response. Automatic gain control, noise processing, clipping and room reflections may bias results. Relative digital levels are not absolute dB SPL; calibration and suitable instrumentation are required for absolute specifications. No compliance or product certification is claimed.
-
-## License
-
-MIT. Independent educational research; not affiliated with a conferencing product manufacturer.
+MIT license applies to Resona's original material, not third-party manuals or proprietary technology. PeopleLink names identify the products under study; no employer endorsement is implied.

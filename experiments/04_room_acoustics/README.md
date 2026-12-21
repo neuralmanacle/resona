@@ -18,3 +18,9 @@ Record session ID, hardware, room, signal settings, calibration, trial filenames
 ## Results
 
 Pending actual execution.
+
+## PeopleLink role-preparation extension (PL-14 PL-26)
+
+Reference ceiling microphone/DSP and AOE arrays. Record direct and late decay, octave bands and C50 = 10 log10(energy 0–50 ms / energy after 50 ms) using valid IR. Repeat at multiple seats; compare room conditions before/after soft furnishings. Qualified lab follows ISO 3382-2.
+
+Evidence tiers: home proxy/simulation; authorized actual DUT; calibrated lab where necessary. See [product atlas](../../docs/peoplelink/product-atlas.md), [validation matrix](../../docs/peoplelink/validation-matrix.md), and [test record](../../templates/test-record.md).

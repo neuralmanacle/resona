@@ -26,3 +26,12 @@ Disable automatic gain control, echo cancellation, noise suppression and enhance
 | Calibration status | TBD |
 | Geometry and room | TBD |
 | Software and versions | TBD |
+
+## PeopleLink-specific tiers
+
+| Home / no purchase | Authorized product access | Professional R&D lab |
+| --- | --- | --- |
+| Mac, Python/SciPy, Ableton, REW; headphones or existing speaker/mic; tape measure | Speakerphone (Quadro or UVC35B), videobar, USB host, remote endpoint; official configuration software and manuals | Audio analyzer, calibrated mic/calibrator/SLM, artificial mouth, acoustic chamber, balanced test fixture/loads, safe amplifier test station |
+| Digital simulation of microphone array, DSP and jitter buffer | Pro Audio DSP/ceiling microphones; approved compatible XLR/balanced interface, Dante Controller with supported AOE devices, isolated managed PoE switch | Synchronized capture, controlled geometry/room, network test fixture, EMC and reliability facilities |
+
+Record actual access and product revision. Borrow or request a demo device only if authorized. Exclude unverified products from physical result claims. Do not purchase professional gear solely for preparation.

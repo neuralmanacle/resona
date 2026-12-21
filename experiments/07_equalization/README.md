@@ -18,3 +18,9 @@ Record session ID, hardware, room, signal settings, calibration, trial filenames
 ## Results
 
 Pending actual execution.
+
+## PeopleLink role-preparation extension (PL-20)
+
+Recreate a seven-band parametric EQ reference inspired by Pro DSP capability and verify filter response, gain, phase and headroom. Measure before/after at fixed and alternate seats, preserve speech detail and avoid aggressive boosts. This is not official tuning software.
+
+Evidence tiers: home proxy/simulation; authorized actual DUT; calibrated lab where necessary. See [product atlas](../../docs/peoplelink/product-atlas.md), [validation matrix](../../docs/peoplelink/validation-matrix.md), and [test record](../../templates/test-record.md).

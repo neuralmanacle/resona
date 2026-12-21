@@ -18,3 +18,9 @@ Record session ID, hardware, room, signal settings, calibration, trial filenames
 ## Results
 
 Pending actual execution.
+
+## PeopleLink role-preparation extension (PL-01)
+
+Compare published 32 kHz Pro DSP and 48 kHz Alpha/AOE formats. Verify reference waveforms, FFT frequency and Nyquist in software; on actual DUT inspect exposed formats and check the usable path bandwidth. Never assume every advertised band applies to all formats.
+
+Evidence tiers: home proxy/simulation; authorized actual DUT; calibrated lab where necessary. See [product atlas](../../docs/peoplelink/product-atlas.md), [validation matrix](../../docs/peoplelink/validation-matrix.md), and [test record](../../templates/test-record.md).

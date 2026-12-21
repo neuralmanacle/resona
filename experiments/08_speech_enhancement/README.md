@@ -18,3 +18,9 @@ Record session ID, hardware, room, signal settings, calibration, trial filenames
 ## Results
 
 Pending actual execution.
+
+## PeopleLink role-preparation extension (PL-11 PL-12 PL-13)
+
+Target conferencing 3A processing: AEC, AGC and ANS. Perform initial controlled offline baseline; then progress to E11 and E12 for echo, double-talk and processing metrics. Use authorized speech only.
+
+Evidence tiers: home proxy/simulation; authorized actual DUT; calibrated lab where necessary. See [product atlas](../../docs/peoplelink/product-atlas.md), [validation matrix](../../docs/peoplelink/validation-matrix.md), and [test record](../../templates/test-record.md).

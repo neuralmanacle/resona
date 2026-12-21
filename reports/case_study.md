@@ -1,21 +1,21 @@
-# Resona engineering case study
+# Resona — PeopleLink-focused Acoustic Engineer case study
 
-Status: planned; no measurements collected.
+Status: **planned; no PeopleLink unit or proxy measurement results collected yet.**
 
-## Abstract
-To be written after experiments.
+## Executive summary
+Independent role preparation using published product specifications and reproducible practical test procedures. No employer affiliation.
 
-## Research questions and setup
-See the methodology and equipment documentation. Record the actual setup here.
+## Product requirements and architecture
+Link the [product atlas](../docs/peoplelink/product-atlas.md), [architecture](../docs/peoplelink/architecture.md) and [validation matrix](../docs/peoplelink/validation-matrix.md). Record selected product models and requirements.
+
+## Actual equipment and methods
+Record device and firmware, hardware, calibration, signal path, environment, test protocols and uncertainty. Distinguish simulations, proxy physical recordings, actual product tests and calibrated lab results.
 
 ## Results
-Pending. Include repeat trials with units, uncertainty and measurement conditions.
+Pending execution. Organize by PL test ID and link test records, plots and permitted data. No invented graphs.
 
-## Discussion
-Pending. Compare observations to hypotheses and examine confounding factors.
+## R&D diagnosis and optimization
+Pending; document before/after change, matched conditions, measured benefit, trade-offs and regression.
 
-## Recommendations
-Pending. Do not derive product recommendations from uncollected data.
-
-## Reproducibility and limitations
-Link data provenance, analysis scripts, software versions and experiment logs.
+## Conclusions and interview discussion
+Pending. Describe verified skills, observed limitations, unanswered specification questions and follow-up lab tests.

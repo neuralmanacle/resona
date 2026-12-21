@@ -18,3 +18,9 @@ Record session ID, hardware, room, signal settings, calibration, trial filenames
 ## Results
 
 Pending actual execution.
+
+## PeopleLink role-preparation extension (PL-06 PL-09 PL-18)
+
+Study Pro DSP THD+N claims and transducer distortion; for bench electrical THD+N use calibrated residual with fundamental removed and specified bandwidth; for home acoustic THD note entire chain. Keep loudness comfortable.
+
+Evidence tiers: home proxy/simulation; authorized actual DUT; calibrated lab where necessary. See [product atlas](../../docs/peoplelink/product-atlas.md), [validation matrix](../../docs/peoplelink/validation-matrix.md), and [test record](../../templates/test-record.md).

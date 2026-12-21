@@ -18,3 +18,9 @@ Record session ID, hardware, room, signal settings, calibration, trial filenames
 ## Results
 
 Pending actual execution.
+
+## PeopleLink role-preparation extension (PL-03)
+
+Reference Quadro 3 m/5 m extension, Alpha 6 m, CM Pro 10 m and R32 4.5 m conditional claims. Compare repeated voice RMS and SNR at each distance; add actual pickup criteria with the engineering team. Never infer pickup range solely from level.
+
+Evidence tiers: home proxy/simulation; authorized actual DUT; calibrated lab where necessary. See [product atlas](../../docs/peoplelink/product-atlas.md), [validation matrix](../../docs/peoplelink/validation-matrix.md), and [test record](../../templates/test-record.md).

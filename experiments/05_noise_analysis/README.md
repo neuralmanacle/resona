@@ -17,3 +17,9 @@ Record session ID, hardware, room, signal settings, calibration, trial filenames
 ## Results
 
 Pending actual execution.
+
+## PeopleLink role-preparation extension (PL-06 PL-12)
+
+Target ceiling mic self-noise/SNR and conferencing suppression. Capture baseline then controlled fan/ambient conditions; compare band PSD. Distinguish environmental noise, electronics self-noise and processed output. Absolute self-noise needs lab calibration.
+
+Evidence tiers: home proxy/simulation; authorized actual DUT; calibrated lab where necessary. See [product atlas](../../docs/peoplelink/product-atlas.md), [validation matrix](../../docs/peoplelink/validation-matrix.md), and [test record](../../templates/test-record.md).
